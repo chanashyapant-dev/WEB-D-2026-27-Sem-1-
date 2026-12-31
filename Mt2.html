@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Boxes</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f3f6fb;
+        }
+
+        .pricing-box {
+            width: 90%;
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 30px;
+            border: 3px solid #333;
+            background-color: white;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .plans {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .plan {
+            width: 220px;
+            padding: 25px 15px;
+            border: 2px solid #333;
+            background-color: #eaf2ff;
+        }
+
+        .plan:nth-child(2) {
+            min-height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .plan h2 {
+            margin-top: 0;
+        }
+
+        .price {
+            color: #1769aa;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 12px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="pricing-box">
+
+        <div class="plans">
+            <div class="plan">
+                <h2>Basic</h2>
+                <p class="price">Rs 0</p>
+                <ul>
+                    <li>1 Project</li>
+                </ul>
+            </div>
+
+            <div class="plan">
+                <h2>Pro</h2>
+                <p class="price">Rs 499</p>
+                <ul>
+                    <li>10 Projects</li>
+                    <li>Email Support</li>
+                </ul>
+            </div>
+
+            <div class="plan">
+                <h2>Team</h2>
+                <p class="price">Rs 999</p>
+                <ul>
+                    <li>Unlimited Use</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
